@@ -1,0 +1,1223 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "Gedung": "Auditorium",
+        "nama": "Auditorium",
+        "kategori": "Fasilitas Umum",
+        "fill": "#f59e0b",
+        "deskripsi": "Gedung Auditorium utama kampus untuk seminar, wisuda, dan acara besar."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [107.576029, -6.873283],
+            [107.575964, -6.873659],
+            [107.576224, -6.8737],
+            [107.576281, -6.873325],
+            [107.576029, -6.873283]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Gedung": "Gedung Vokasi",
+        "nama": "Gedung Vokasi",
+        "kategori": "Akademik",
+        "fill": "#3b82f6",
+        "deskripsi": "Gedung perkuliahan dan laboratorium program studi vokasi."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [107.575255, -6.873212],
+            [107.575227, -6.873584],
+            [107.575505, -6.873604],
+            [107.575786, -6.873628],
+            [107.5758145, -6.8732581],
+            [107.575255, -6.873212]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Gedung": "Gedung Anggrek",
+        "nama": "Gedung Anggrek",
+        "kategori": "Akademik",
+        "fill": "#8b5cf6",
+        "deskripsi": "Gedung perkuliahan dan ruang dosen Gedung Anggrek."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [107.575516, -6.872557],
+            [107.575462, -6.873013],
+            [107.575836, -6.87306],
+            [107.575887, -6.872597],
+            [107.575516, -6.872557]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Gedung": "Gedung FLTB",
+        "nama": "Gedung FLTB",
+        "kategori": "Akademik",
+        "fill": "#06b6d4",
+        "deskripsi": "Fakultas Logistik, Teknologi, dan Bisnis."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [107.576172, -6.872489],
+            [107.576097, -6.872949],
+            [107.576444, -6.873001],
+            [107.576515, -6.872543],
+            [107.576172, -6.872489]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Gedung": "Gedung Rafflesia",
+        "nama": "Gedung Rafflesia",
+        "kategori": "Akademik",
+        "fill": "#ef4444",
+        "deskripsi": "Gedung perkuliahan Rafflesia."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [107.576816, -6.87218],
+            [107.57675, -6.872631],
+            [107.577074, -6.872676],
+            [107.577136, -6.872229],
+            [107.576816, -6.87218]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Gedung": "Gedung Rektorat",
+        "nama": "Gedung Rektorat",
+        "kategori": "Administrasi",
+        "fill": "#f97316",
+        "deskripsi": "Kantor Rektorat dan Administrasi Pusat Kampus."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [107.57554, -6.873691],
+            [107.575507, -6.873866],
+            [107.575818, -6.873925],
+            [107.575851, -6.873747],
+            [107.57554, -6.873691]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Gedung": "Sekretariat Himpunan Vokasi",
+        "nama": "Sekretariat Himpunan Vokasi",
+        "kategori": "Kemahasiswaan",
+        "fill": "#ec4899",
+        "deskripsi": "Ruang sekretariat organisasi kemahasiswaan Vokasi."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [107.575177, -6.873199],
+            [107.575157, -6.873327],
+            [107.575148, -6.873393],
+            [107.575139, -6.873455],
+            [107.575178, -6.873462],
+            [107.575187, -6.873408],
+            [107.575207, -6.873411],
+            [107.57522, -6.873334],
+            [107.575233, -6.873258],
+            [107.575213, -6.873255],
+            [107.575219, -6.873204],
+            [107.575177, -6.873199]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Gedung": "Pos & Fasilitas Vokasi",
+        "nama": "Pos & Fasilitas Vokasi",
+        "kategori": "Fasilitas",
+        "fill": "#64748b",
+        "deskripsi": "Pos penjagaan dan fasilitas penunjang area Vokasi."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [107.575131, -6.87346],
+            [107.575127, -6.873506],
+            [107.575198, -6.873513],
+            [107.575203, -6.873466],
+            [107.575131, -6.87346]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Gedung": "Parkiran Vokasi",
+        "nama": "Parkiran Vokasi",
+        "kategori": "Parkir",
+        "fill": "#94a3b8",
+        "deskripsi": "Area parkir kendaraan roda dua dan empat Gedung Vokasi."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [107.575127, -6.873513],
+            [107.575116, -6.873584],
+            [107.575176, -6.873595],
+            [107.575188, -6.873525],
+            [107.575127, -6.873513]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Gedung": "Masjid Nurul Ilmi",
+        "nama": "Masjid Nurul Ilmi",
+        "kategori": "Ibadah",
+        "fill": "#10b981",
+        "deskripsi": "Masjid utama kampus untuk ibadah sholat dan kegiatan keagamaan."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [107.575938, -6.872766],
+            [107.575912, -6.872861],
+            [107.576013, -6.872887],
+            [107.576038, -6.872794],
+            [107.575938, -6.872766]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Gedung": "Selasar Masjid Nurul Ilmi",
+        "nama": "Selasar Masjid Nurul Ilmi",
+        "kategori": "Ibadah",
+        "fill": "#34d399",
+        "deskripsi": "Area selasar dan wudhu Masjid Nurul Ilmi."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [107.57591, -6.872878],
+            [107.575898, -6.872942],
+            [107.575964, -6.872953],
+            [107.575975, -6.872889],
+            [107.57591, -6.872878]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Gedung": "Pelataran Nurul Ilmi",
+        "nama": "Pelataran Nurul Ilmi",
+        "kategori": "Ibadah",
+        "fill": "#6ee7b7",
+        "deskripsi": "Pelataran terbuka depan Masjid Nurul Ilmi."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [107.576008, -6.872632],
+            [107.575966, -6.872721],
+            [107.576065, -6.872767],
+            [107.576108, -6.872678],
+            [107.576008, -6.872632]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Gedung": "Lapangan Tennis",
+        "nama": "Lapangan Tennis",
+        "kategori": "Olahraga",
+        "fill": "#22c55e",
+        "deskripsi": "Fasilitas lapangan olahraga tennis outdoor."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [107.576766, -6.872756],
+            [107.576729, -6.873013],
+            [107.576992, -6.873054],
+            [107.577028, -6.872793],
+            [107.576766, -6.872756]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Gedung": "Sarana Prasarana A",
+        "nama": "Sarana Prasarana A",
+        "kategori": "Fasilitas",
+        "fill": "#a855f7",
+        "deskripsi": "Gedung pemeliharaan sarana dan prasarana kampus A."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [107.576674, -6.872787],
+            [107.576653, -6.872941],
+            [107.576717, -6.87295],
+            [107.576738, -6.872796],
+            [107.576674, -6.872787]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Gedung": "Sarana Prasarana B",
+        "nama": "Sarana Prasarana B",
+        "kategori": "Fasilitas",
+        "fill": "#c084fc",
+        "deskripsi": "Gedung pemeliharaan sarana dan prasarana kampus B."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [107.576655, -6.87299],
+            [107.576653, -6.873059],
+            [107.576688, -6.87306],
+            [107.576691, -6.872991],
+            [107.576655, -6.87299]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Gedung": "GOR (Gelanggang Olahraga)",
+        "nama": "GOR (Gelanggang Olahraga)",
+        "kategori": "Olahraga",
+        "fill": "#6366f1",
+        "deskripsi": "Gedung Olahraga indoor untuk futsal, basket, bulutangkis, dan acara kemahasiswaan."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [107.576544, -6.873162],
+            [107.576506, -6.873438],
+            [107.576812, -6.873478],
+            [107.576848, -6.873205],
+            [107.576544, -6.873162]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Gedung": "Tribun GOR",
+        "nama": "Tribun GOR",
+        "kategori": "Olahraga",
+        "fill": "#818cf8",
+        "deskripsi": "Tribun penonton area gelanggang olahraga."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [107.576888, -6.873148],
+            [107.576874, -6.873233],
+            [107.576877, -6.873233],
+            [107.576869, -6.873278],
+            [107.576867, -6.873278],
+            [107.576861, -6.873316],
+            [107.576854, -6.873367],
+            [107.576834, -6.873364],
+            [107.576819, -6.873468],
+            [107.576863, -6.873474],
+            [107.576871, -6.873422],
+            [107.576878, -6.873371],
+            [107.576893, -6.873374],
+            [107.576899, -6.873331],
+            [107.576906, -6.873285],
+            [107.576929, -6.873288],
+            [107.576936, -6.873241],
+            [107.576938, -6.873242],
+            [107.57695, -6.873159],
+            [107.576888, -6.873148]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Gedung": "Kantin GOR",
+        "nama": "Kantin GOR",
+        "kategori": "Kantin",
+        "fill": "#f59e0b",
+        "deskripsi": "Kantin makanan dan minuman samping GOR."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [107.5765, -6.873532],
+            [107.576485, -6.873616],
+            [107.57658, -6.873631],
+            [107.576592, -6.873549],
+            [107.5765, -6.873532]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Gedung": "Workshop Teknik",
+        "nama": "Workshop Teknik",
+        "kategori": "Laboratorium",
+        "fill": "#0ea5e9",
+        "deskripsi": "Bengkel kerja dan praktikum keteknikan."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [107.57665, -6.873649],
+            [107.576617, -6.873805],
+            [107.576731, -6.873828],
+            [107.576762, -6.873675],
+            [107.57665, -6.873649]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Gedung": "Center of Technology",
+        "nama": "Center of Technology",
+        "kategori": "Laboratorium",
+        "fill": "#0284c7",
+        "deskripsi": "Pusat riset teknologi, komputer, dan inovasi kampus."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [107.576639, -6.87385],
+            [107.57663, -6.873878],
+            [107.57671, -6.873902],
+            [107.576718, -6.873877],
+            [107.576639, -6.87385]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Gedung": "Pendopo Kampus",
+        "nama": "Pendopo Kampus",
+        "kategori": "Fasilitas Umum",
+        "fill": "#f97316",
+        "deskripsi": "Pendopo tempat berkumpul, diskusi santai, dan ruang terbuka mahasiswa."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [107.576035, -6.873102],
+            [107.575996, -6.873096],
+            [107.575983, -6.873194],
+            [107.576095, -6.87321],
+            [107.576112, -6.873082],
+            [107.576041, -6.873072],
+            [107.576035, -6.873102]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Gedung": "Perpustakaan",
+        "nama": "Perpustakaan",
+        "kategori": "Fasilitas Umum",
+        "fill": "#dc2626",
+        "deskripsi": "Perpustakaan pusat kampus dan ruang baca referensi."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [107.576207, -6.873201],
+            [107.576202, -6.87323],
+            [107.576252, -6.873238],
+            [107.576257, -6.873209],
+            [107.576207, -6.873201]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Gedung": "Paviliun Gandaria A",
+        "nama": "Paviliun Gandaria A",
+        "kategori": "Akademik",
+        "fill": "#64748b",
+        "deskripsi": "Gedung kelas Paviliun Gandaria blok A."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [107.575036, -6.873744],
+            [107.575031, -6.873818],
+            [107.575189, -6.873829],
+            [107.575178, -6.873918],
+            [107.575409, -6.873951],
+            [107.575421, -6.873861],
+            [107.575189, -6.873828],
+            [107.575192, -6.873753],
+            [107.575036, -6.873744]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Gedung": "Paviliun Gandaria B",
+        "nama": "Paviliun Gandaria B",
+        "kategori": "Akademik",
+        "fill": "#64748b",
+        "deskripsi": "Gedung kelas Paviliun Gandaria blok B."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [107.57502, -6.873848],
+            [107.575011, -6.873947],
+            [107.575148, -6.873962],
+            [107.575158, -6.873867],
+            [107.57502, -6.873848]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Gedung": "Paviliun Gandaria C",
+        "nama": "Paviliun Gandaria C",
+        "kategori": "Akademik",
+        "fill": "#64748b",
+        "deskripsi": "Gedung kelas Paviliun Gandaria blok C."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [107.575186, -6.873989],
+            [107.575175, -6.874065],
+            [107.57534, -6.874088],
+            [107.57535, -6.874011],
+            [107.575186, -6.873989]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Gedung": "Paviliun Gandaria D",
+        "nama": "Paviliun Gandaria D",
+        "kategori": "Akademik",
+        "fill": "#64748b",
+        "deskripsi": "Gedung kelas Paviliun Gandaria blok D."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [107.57486, -6.873908],
+            [107.574845, -6.873993],
+            [107.574941, -6.87401],[107.574958, -6.873928],
+            [107.57486, -6.873908]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Gedung": "Pos Satpam & Kantor Pos",
+        "nama": "Pos Satpam & Kantor Pos",
+        "kategori": "Keamanan",
+        "fill": "#b45309",
+        "deskripsi": "Pos Keamanan gerbang utama kampus dan gerai layanan Kantor Pos."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [107.575957, -6.874012],
+            [107.575943, -6.874117],
+            [107.575895, -6.874125],
+            [107.575868, -6.87428],
+            [107.57596, -6.874297],
+            [107.575987, -6.874139],
+            [107.576068, -6.874136],
+            [107.57611, -6.874144],
+            [107.576168, -6.874167],
+            [107.576197, -6.874089],
+            [107.57614, -6.874069],
+            [107.576079, -6.874031],
+            [107.575957, -6.874012]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Gedung": "Gedung YPBPI",
+        "nama": "Gedung YPBPI",
+        "kategori": "Administrasi",
+        "fill": "#f59e0b",
+        "deskripsi": "Gedung Yayasan Pendidikan Bhakti Pos Indonesia (YPBPI)."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [107.575643, -6.874437],
+            [107.575546, -6.874692],
+            [107.575638, -6.874731],
+            [107.575736, -6.874475],
+            [107.575643, -6.874437]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Gedung": "Gedung MBG",
+        "nama": "Gedung MBG",
+        "kategori": "Akademik",
+        "fill": "#0284c7",
+        "deskripsi": "Gedung Program Pascasarjana Magister Bisnis Terapan."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [107.577009, -6.87192],
+            [107.57693, -6.871989],
+            [107.577055, -6.872134],
+            [107.577132, -6.872065],
+            [107.577009, -6.87192]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Gedung": "Sekretariat Himpunan 1",
+        "nama": "Sekretariat Himpunan 1",
+        "kategori": "Kemahasiswaan",
+        "fill": "#db2777",
+        "deskripsi": "Gedung himpunan mahasiswa unit 1."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [107.576203, -6.872253],
+            [107.576152, -6.872373],
+            [107.576192, -6.872389],
+            [107.576243, -6.87227],
+            [107.576203, -6.872253]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Gedung": "Sekretariat Himpunan 2",
+        "nama": "Sekretariat Himpunan 2",
+        "kategori": "Kemahasiswaan",
+        "fill": "#db2777",
+        "deskripsi": "Gedung himpunan mahasiswa unit 2."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [107.576379, -6.87222],
+            [107.576332, -6.872296],
+            [107.576463, -6.872378],
+            [107.57651, -6.872304],
+            [107.576379, -6.87222]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Gedung": "Sekretariat Himpunan 3",
+        "nama": "Sekretariat Himpunan 3",
+        "kategori": "Kemahasiswaan",
+        "fill": "#db2777",
+        "deskripsi": "Gedung himpunan mahasiswa unit 3."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [107.576265, -6.872206],
+            [107.576264, -6.87224],
+            [107.576309, -6.872236],
+            [107.576307, -6.872205],
+            [107.576265, -6.872206]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Gedung": "Ruang Serba Guna",
+        "nama": "Ruang Serba Guna",
+        "kategori": "Fasilitas Umum",
+        "fill": "#14b8a6",
+        "deskripsi": "Ruang serbaguna untuk kegiatan dan rapat kampus."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [107.576211, -6.872412],
+            [107.576201, -6.872472],
+            [107.576265, -6.872479],
+            [107.576274, -6.872424],
+            [107.576211, -6.872412]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Gedung": "Menara Air Kampus",
+        "nama": "Menara Air Kampus",
+        "kategori": "Utilitas",
+        "fill": "#64748b",
+        "deskripsi": "Fasilitas tandon dan distribusi pasokan air bersih kampus."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [107.576576, -6.872289],
+            [107.576565, -6.872415],
+            [107.576652, -6.872422],
+            [107.576664, -6.8723],
+            [107.576576, -6.872289]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Gedung": "Halte Kampus",
+        "nama": "Halte Kampus",
+        "kategori": "Transportasi",
+        "fill": "#eab308",
+        "deskripsi": "Titik henti shuttle bus dan angkutan lingkungan kampus."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [107.5763246, -6.8734603],
+            [107.5763172, -6.873509],
+            [107.576376, -6.8735168],
+            [107.5763833, -6.8734682],
+            [107.5763558, -6.8734652],
+            [107.5763246, -6.8734603]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Gedung": "Koperasi Mahasiswa",
+        "nama": "Koperasi Mahasiswa",
+        "kategori": "Fasilitas Umum",
+        "fill": "#10b981",
+        "deskripsi": "Koperasi penyedia kebutuhan perkuliahan, percetakan, dan konsumsi."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [107.5765624, -6.8734616],
+            [107.5765606, -6.8734834],
+            [107.5765601, -6.8734947],
+            [107.576641, -6.8735035],
+            [107.5766447, -6.8734689],
+            [107.5765624, -6.8734616]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Gedung": "Gedung Genset & Utilitas",
+        "nama": "Gedung Genset & Utilitas",
+        "kategori": "Utilitas",
+        "fill": "#475569",
+        "deskripsi": "Ruang genset kelistrikan dan utilitas utama."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [107.5765595, -6.8725625],
+            [107.5765557, -6.8725965],
+            [107.5765852, -6.8726003],
+            [107.5766154, -6.8726032],
+            [107.5766192, -6.8725672],
+            [107.5765595, -6.8725625]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Gedung": "Parkiran Rektorat",
+        "nama": "Parkiran Rektorat",
+        "kategori": "Parkir",
+        "fill": "#94a3b8",
+        "deskripsi": "Area parkir pejabat struktural dan tamu Rektorat."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [107.5754904, -6.8739165],
+            [107.5754493, -6.8740577],
+            [107.5754162, -6.8741705],
+            [107.5756845, -6.8742566],
+            [107.5757301, -6.873968],
+            [107.5756031, -6.8739379],
+            [107.5754904, -6.8739165]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "Jalan Utama Kampus (Ring Road)",
+        "tipe": "jalan",
+        "kategori": "Jalan Utama"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [107.574769, -6.873968],
+          [107.575342, -6.874226],
+          [107.575938, -6.874472],
+          [107.576025, -6.874191],
+          [107.576198, -6.87419],
+          [107.576443, -6.874068],
+          [107.576717, -6.87394],
+          [107.576804, -6.873607],
+          [107.576868, -6.873495],
+          [107.576966, -6.873242],
+          [107.577053, -6.872969],
+          [107.577103, -6.872705],
+          [107.5771495, -6.872391],
+          [107.577172, -6.87208],
+          [107.577046, -6.871924],
+          [107.576994, -6.871916],
+          [107.576804, -6.872082],
+          [107.576745, -6.8721],
+          [107.5767, -6.872245],
+          [107.576552, -6.872276],
+          [107.57636, -6.872187],
+          [107.576195, -6.872155],
+          [107.5760834, -6.8725608],
+          [107.5756309, -6.8725304],
+          [107.575544, -6.8725253],
+          [107.5754724, -6.8725291],
+          [107.575463, -6.872557],
+          [107.575391, -6.873053],
+          [107.575157, -6.873113],
+          [107.575071, -6.873592],
+          [107.574992, -6.87365],
+          [107.574929, -6.873765],
+          [107.574767, -6.873962]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "Jalur Akses Gedung YPBPI",
+        "tipe": "jalan",
+        "kategori": "Jalur Penghubung"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [107.575342, -6.874226],
+          [107.5756557, -6.8743505],
+          [107.5755278, -6.874697],
+          [107.5756488, -6.8747531],
+          [107.5759034, -6.874458],
+          [107.575938, -6.874472]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "Jalur Koridor Tengah (Nurul Ilmi - Vokasi)",
+        "tipe": "jalan",
+        "kategori": "Jalur Penghubung"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [107.5760834, -6.8725608],
+          [107.5759143, -6.8729667],
+          [107.5758943, -6.8732126],
+          [107.5758787, -6.8734899],
+          [107.5758086, -6.8734847]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "Jalur Penghubung Rektorat - Vokasi",
+        "tipe": "jalan",
+        "kategori": "Jalur Penghubung"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [107.5758787, -6.8734899],
+          [107.5758726, -6.8736155],
+          [107.5758658, -6.8736912],
+          [107.5757336, -6.8736722],
+          [107.5757284, -6.8737145]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "Jalur Akses Auditorium Barat",
+        "tipe": "jalan",
+        "kategori": "Jalur Penghubung"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [107.5758787, -6.8734899],
+          [107.5758754, -6.873567],
+          [107.5759653, -6.873572],
+          [107.576029, -6.87345]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "Jalur Parkiran Vokasi - Rektorat",
+        "tipe": "jalan",
+        "kategori": "Jalur Penghubung"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [107.575071, -6.873592],
+          [107.5751325, -6.873601],
+          [107.5751285, -6.8736237],
+          [107.5757347, -6.8736723]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "Jalur Penghubung Paviliun Gandaria",
+        "tipe": "jalan",
+        "kategori": "Jalur Penghubung"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [107.5752254, -6.8736329],
+          [107.5752163, -6.8737339],
+          [107.5751838, -6.8739534],
+          [107.574929, -6.873765]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "Jalur Selasar Rektorat Barat",
+        "tipe": "jalan",
+        "kategori": "Jalur Penghubung"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [107.5757347, -6.8736723],
+          [107.5755052, -6.8736542],
+          [107.575498, -6.873737],
+          [107.575453, -6.8737323],
+          [107.5754483, -6.8738011]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "Jalur Parkiran Rektorat & Gandaria Selatan",
+        "tipe": "jalan",
+        "kategori": "Jalur Penghubung"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [107.5754483, -6.8738011],
+          [107.5754458, -6.8738824],
+          [107.5754258, -6.8739963],
+          [107.5751838, -6.8739534],
+          [107.575342, -6.874226]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "Jalur Koridor Timur (Pendopo - Halte - Koperasi)",
+        "tipe": "jalan",
+        "kategori": "Jalur Penghubung"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [107.5758943, -6.8732126],
+          [107.5763381, -6.8732751],
+          [107.5763644, -6.8733164],
+          [107.5763485, -6.8734347],
+          [107.5765624, -6.8734616]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "Jalur Akses Pendopo",
+        "tipe": "jalan",
+        "kategori": "Jalur Penghubung"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [107.5760316, -6.8732316],
+          [107.5760361, -6.8732114],
+          [107.57605, -6.87315]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "Jalur Akses Perpustakaan",
+        "tipe": "jalan",
+        "kategori": "Jalur Penghubung"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [107.5762235, -6.8732574],
+          [107.5762261, -6.8732427],
+          [107.57623, -6.87322]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "Jalur Akses Gedung Anggrek",
+        "tipe": "jalan",
+        "kategori": "Jalur Penghubung"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [107.5759143, -6.8729667],
+          [107.5759088, -6.8730316],
+          [107.5758593, -6.8730224],
+          [107.57567, -6.8728]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "Jalur Koridor Koperasi - GOR ke Ring Road Timur",
+        "tipe": "jalan",
+        "kategori": "Jalur Penghubung"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [107.5765624, -6.8734616],
+          [107.57668, -6.87352],
+          [107.576804, -6.873607]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "Jalur Akses GOR & Lapangan Tennis",
+        "tipe": "jalan",
+        "kategori": "Jalur Penghubung"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [107.57667, -6.87332],
+          [107.576868, -6.873495],
+          [107.576966, -6.873242],
+          [107.57688, -6.8729],
+          [107.577053, -6.872969]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "Jalur Akses FLTB & Ruang Serbaguna",
+        "tipe": "jalan",
+        "kategori": "Jalur Penghubung"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [107.5760834, -6.8725608],
+          [107.576211, -6.872412],
+          [107.57631, -6.87272],
+          [107.57636, -6.872187]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "Jalur Akses Rafflesia & MBG",
+        "tipe": "jalan",
+        "kategori": "Jalur Penghubung"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [107.576745, -6.8721],
+          [107.576816, -6.87218],
+          [107.577009, -6.87192],
+          [107.577172, -6.87208],
+          [107.577103, -6.872705]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "Jalur Akses Center of Technology & Workshop",
+        "tipe": "jalan",
+        "kategori": "Jalur Penghubung"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [107.576443, -6.874068],
+          [107.57665, -6.87375],
+          [107.57667, -6.87387],
+          [107.576717, -6.87394]
+        ]
+      }
+    }
+  ]
+}
