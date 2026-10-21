@@ -1,9 +1,8 @@
 import { getJSON } from "https://cdn.jsdelivr.net/gh/jscroot/lib@0.2.8/api.min.js";
 import { onClick, getValue, setValue, setInner } from "https://cdn.jsdelivr.net/gh/jscroot/lib@0.2.8/element.min.js";
 
-// ==========================================
 // 1. INISIALISASI PETA LEAFLET
-// ==========================================
+
 const map = L.map('map', {
   zoomControl: false
 }).setView([-6.8732, 107.5758], 18);
@@ -27,9 +26,8 @@ L.control.layers({
   "Peta Terang (Voyager)": voyagerLayer
 }, null, { position: 'topright' }).addTo(map);
 
-// ==========================================
 // 2. STATE DATA APLIKASI
-// ==========================================
+
 const dataGedung = {};
 const roadNodes = [];
 const roadEdges = [];
@@ -40,9 +38,8 @@ let markerAwal = null;
 let markerTujuan = null;
 let layerGeoJSONUtama = null;
 
-// ==========================================
+
 // 3. FUNGSI GEOMETRI & PENGHITUNGAN JARAK
-// ==========================================
 
 // Menghitung jarak haversine dalam meter antara dua titik [lat, lng]
 function hitungJarakMeter(p1, p2) {
@@ -73,9 +70,8 @@ function hitungCentroid(coordinates) {
   return [latSum / count, lngSum / count];
 }
 
-// ==========================================
+
 // 4. MEMBANGUN GRAPH JARINGAN JALAN KAMPUS
-// ==========================================
 
 // Cluster / Snap titik koordinat jalan yang berdekatan (toleransi 14 meter)
 function cariAtauBuatNodeJalan(latLng) {
@@ -152,11 +148,11 @@ function cariRuteDijkstra(startNode, targetNode) {
   };
 }
 
-// ==========================================
+
 // 5. MEMUAT DATA GEOJSON DENGAN CROOTJS
-// ==========================================
+
 const namaFileGeoJSONUtama = "./geo.json";
-const namaFileGeoJSONCadangan = "./geo.json";
+const namaFileGeoJSONCadangan = "./714240062.geojson";
 
 function prosesDataGeoJSON(geoData) {
   if (!geoData || !geoData.features || geoData.features.length === 0) {
@@ -282,9 +278,9 @@ function prosesDataGeoJSON(geoData) {
   if (daftarGedung.length > 0) {
     populasiDropdown(daftarGedung);
     setInner("info-box", `
-      <div style="font-size: 0.82rem; color: #f8fafc;">
+      <div style="font-size: 0.82rem; color: #0f172a;">
         ✅ Siap menavigasi <b>${daftarGedung.length} gedung</b> via polyline jalan.
-        <div style="font-size: 0.75rem; color: #94a3b8; margin-top: 4px;">
+        <div style="font-size: 0.75rem; color: #64748b; margin-top: 4px;">
           Pilih lokasi dari dropdown atau klik langsung bangunan di peta.
         </div>
       </div>
@@ -313,9 +309,8 @@ getJSON(namaFileGeoJSONUtama, (resUtama) => {
   }
 });
 
-// ==========================================
 // 6. POPULASI OPSI DROPDOWN
-// ==========================================
+
 function populasiDropdown(daftarGedung) {
   const selectAwal = document.getElementById("titikAwal");
   const selectTujuan = document.getElementById("titikTujuan");
@@ -348,9 +343,8 @@ window.pilihDariPeta = function(jenis, namaGedung) {
   map.closePopup();
 };
 
-// ==========================================
+
 // 7. HANDLING TOMBOL & AKSI DENGAN CROOTJS
-// ==========================================
 
 // Tombol Tampilkan Rute
 onClick("btnCariRute", () => {
@@ -464,7 +458,7 @@ onClick("btnCariRute", () => {
   const estimasiMenit = Math.max(1, Math.round(totalJarakMeter / 75));
 
   setInner("info-box", `
-    <div style="color: #ffffff; font-weight: 600; margin-bottom: 6px;">
+    <div style="color: #0f172a; font-weight: 600; margin-bottom: 6px;">
       📍 Rute: <b>${awal}</b> ➔ <b>${tujuan}</b>
     </div>
     <div class="route-metrics">
@@ -477,7 +471,7 @@ onClick("btnCariRute", () => {
         <div class="metric-value">~${estimasiMenit} Menit</div>
       </div>
     </div>
-    <div style="margin-top: 8px; font-size: 0.72rem; color: #94a3b8; display: flex; align-items: center; gap: 4px;">
+    <div style="margin-top: 8px; font-size: 0.72rem; color: #64748b; display: flex; align-items: center; gap: 4px;">
       <span>✓</span> Rute berhasil dihitung melalui polyline jaringan jalan kampus.
     </div>
   `);
@@ -512,7 +506,7 @@ onClick("btnReset", () => {
   setValue("titikTujuan", "");
 
   setInner("info-box", `
-    <span style="color: #94a3b8;">
+    <span style="color: #64748b;">
       Rute telah direset. Silakan pilih kembali titik berangkat dan titik tujuan.
     </span>
   `);
