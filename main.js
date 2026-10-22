@@ -151,7 +151,7 @@ function cariRuteDijkstra(startNode, targetNode) {
 
 // 5. MEMUAT DATA GEOJSON DENGAN CROOTJS
 
-const namaFileGeoJSONUtama = "./geo.json";
+const namaFileGeoJSONUtama = "./NavigasiPedia.geojson";
 const namaFileGeoJSONCadangan = "./714240062.geojson";
 
 function prosesDataGeoJSON(geoData) {
