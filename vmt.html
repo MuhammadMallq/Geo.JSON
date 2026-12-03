@@ -37,10 +37,30 @@ const map = new maplibregl.Map({
   }
 });
 map.addControl(new maplibregl.NavigationControl());
+const layerKlik = ['bangunan-fill', 'poi'];   // jalan tidak ikut diklik
+let popup = null;
 map.on('click', e => {
-  const f = map.queryRenderedFeatures(e.point)[0];
-  if (f) new maplibregl.Popup().setLngLat(e.lngLat)
-    .setHTML(`<b>${f.properties.nama || f.properties.Gedung || '-'}</b><br>${f.properties.kategori || ''}`).addTo(map);
+  const f = map.queryRenderedFeatures(e.point, { layers: layerKlik })[0];
+  if (!f) return;
+  const p = f.properties;
+  const nama = p.nama || p.Gedung;
+  if (!nama) return;                           // fitur tanpa nama tidak memunculkan popup
+  const box = document.createElement('div');
+  const judul = document.createElement('b');
+  judul.textContent = nama;
+  box.appendChild(judul);
+  [p.kategori, p.deskripsi].forEach(t => {
+    if (!t) return;
+    const d = document.createElement('div');
+    d.textContent = t;
+    box.appendChild(d);
+  });
+  if (popup) popup.remove();
+  popup = new maplibregl.Popup({ maxWidth: '260px' }).setLngLat(e.lngLat).setDOMContent(box).addTo(map);
+});
+layerKlik.forEach(id => {
+  map.on('mouseenter', id, () => map.getCanvas().style.cursor = 'pointer');
+  map.on('mouseleave', id, () => map.getCanvas().style.cursor = '');
 });
 function lonLat2Tile(lng, lat, z){ const n=2**z;
   return [Math.floor((lng+180)/360*n),
