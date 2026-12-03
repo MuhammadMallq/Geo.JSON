@@ -1,0 +1,48 @@
+{
+  "tilejson": "2.2.0",
+  "name": "VMT Kampus ULBI - 714240062",
+  "scheme": "xyz",
+  "format": "pbf",
+  "minzoom": 0,
+  "maxzoom": 20,
+  "bounds": [
+    107.574767,
+    -6.874753,
+    107.577172,
+    -6.871916
+  ],
+  "center": [
+    107.5759695,
+    -6.8733345,
+    17
+  ],
+  "tiles": [
+    "https://muhammadmallq.github.io/Geo.JSON/tiles/{z}/{x}/{y}.pbf"
+  ],
+  "vector_layers": [
+    {
+      "id": "bangunan",
+      "fields": {
+        "Gedung": "String",
+        "nama": "String",
+        "kategori": "String",
+        "fill": "String",
+        "deskripsi": "String"
+      }
+    },
+    {
+      "id": "jalan",
+      "fields": {
+        "nama": "String",
+        "tipe": "String",
+        "kategori": "String"
+      }
+    },
+    {
+      "id": "poi",
+      "fields": {
+        "Gedung": "String"
+      }
+    }
+  ]
+}

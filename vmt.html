@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vector Map Tile - Kampus ULBI (714240062)</title>
+<link rel="stylesheet" href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css">
+<style>
+  html,body,#map{margin:0;height:100%}
+  #info{position:absolute;top:10px;left:10px;z-index:2;background:#fff;padding:8px 12px;border-radius:8px;font:13px system-ui;box-shadow:0 2px 10px #0003}
+</style>
+</head>
+<body>
+<div id="map"></div>
+<div id="info">VMT 714240062 &mdash; z/x/y: <b id="zxy">-</b></div>
+<script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
+<script>
+const map = new maplibregl.Map({
+  container: 'map',
+  center: [107.5759, -6.8733], zoom: 17, minZoom: 14, maxZoom: 22,
+  style: {
+    version: 8,
+    sources: {
+      kampus: { type: 'vector', url: 'tiles.json' }   // TileJSON -> tiles/{z}/{x}/{y}.pbf
+    },
+    layers: [
+      { id: 'bg', type: 'background', paint: { 'background-color': '#f1f5f9' } },
+      { id: 'bangunan-fill', type: 'fill', source: 'kampus', 'source-layer': 'bangunan',
+        paint: { 'fill-color': ['coalesce', ['get', 'fill'], '#94a3b8'], 'fill-opacity': 0.8 } },
+      { id: 'bangunan-line', type: 'line', source: 'kampus', 'source-layer': 'bangunan',
+        paint: { 'line-color': '#334155', 'line-width': 1 } },
+      { id: 'jalan', type: 'line', source: 'kampus', 'source-layer': 'jalan',
+        paint: { 'line-color': '#475569', 'line-width': 3 } },
+      { id: 'poi', type: 'circle', source: 'kampus', 'source-layer': 'poi',
+        paint: { 'circle-radius': 5, 'circle-color': '#ef4444', 'circle-stroke-width': 1.5, 'circle-stroke-color': '#fff' } }
+    ]
+  }
+});
+map.addControl(new maplibregl.NavigationControl());
+map.on('click', e => {
+  const f = map.queryRenderedFeatures(e.point)[0];
+  if (f) new maplibregl.Popup().setLngLat(e.lngLat)
+    .setHTML(`<b>${f.properties.nama || f.properties.Gedung || '-'}</b><br>${f.properties.kategori || ''}`).addTo(map);
+});
+function lonLat2Tile(lng, lat, z){ const n=2**z;
+  return [Math.floor((lng+180)/360*n),
+          Math.floor((1-Math.log(Math.tan(lat*Math.PI/180)+1/Math.cos(lat*Math.PI/180))/Math.PI)/2*n)]; }
+map.on('move', () => { const c=map.getCenter(), z=Math.floor(map.getZoom());
+  const [x,y]=lonLat2Tile(c.lng,c.lat,z); document.getElementById('zxy').textContent=`${z}/${x}/${y}`; });
+</script>
+</body>
+</html>
